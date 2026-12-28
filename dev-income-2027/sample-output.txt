@@ -1,0 +1,24 @@
+=== 2027 Developer Side-Income Simulator (10 hrs/wk = 520 hrs/yr, 25% tax reserve, 40% non-US cards) ===
+
+--- PART 1: YEAR 1 vs YEAR 2 (520 hrs/year each) ---
+Productized Tech Sprint ($2,500 fixed)      | Y1 Gross $   20000 | Fees $  702.4 ( 3.5%) | COGS $      0 | Y1 Net $ 14113.2 ($27.14/hr) | Y2 Net $ 21349.8 ($41.06/hr) | M24 MRR $   2500 | BE M4
+B2B Metered Micro-SaaS ($49/mo capped)      | Y1 Gross $    7546 | Fees $ 537.44 ( 7.1%) | COGS $    539 | Y1 Net $ 4537.17 ($ 8.73/hr) | Y2 Net $15095.97 ($29.03/hr) | M24 MRR $   2352 | BE M4
+Flat-Price AI Wrapper ($19/mo unlimited)    | Y1 Gross $    8493 | Fees $ 738.13 ( 8.7%) | COGS $2561.31 | Y1 Net $ 3490.17 ($ 6.71/hr) | Y2 Net $ 7775.92 ($14.95/hr) | M24 MRR $   1577 | BE M3
+Paid Dev Kit / Boilerplate ($39 once)       | Y1 Gross $    4875 | Fees $ 758.12 (15.6%) | COGS $      0 | Y1 Net $ 2952.66 ($ 5.68/hr) | Y2 Net $ 2236.32 ($  4.3/hr) | M24 MRR $    312 | BE M3
+Mobile Utility App ($4.99/mo, 15% tier)     | Y1 Gross $ 3318.35 | Fees $ 497.75 (  15%) | COGS $      0 | Y1 Net $ 1797.45 ($ 3.46/hr) | Y2 Net $ 4526.52 ($  8.7/hr) | M24 MRR $ 668.66 | BE M5
+Open-Source + GitHub Sponsors + Writing     | Y1 Gross $    1305 | Fees $     12 ( 0.9%) | COGS $      0 | Y1 Net $  834.75 ($ 1.61/hr) | Y2 Net $ 3590.25 ($  6.9/hr) | M24 MRR $    480 | BE M5
+Hybrid: Sprints (cash) + B2B SaaS (equity)  | Y1 Gross $   16175 | Fees $ 706.63 ( 4.4%) | COGS $  262.5 | Y1 Net $ 10909.4 ($20.98/hr) | Y2 Net $17318.51 ($ 33.3/hr) | M24 MRR $   1715 | BE M3
+
+--- PART 2: FLAT $19/MO AI WRAPPER MARGIN CLIFF (break-even at 59.7% power users) ---
+Power users  0% | Blended API $  1.8 | Polar fee $1.56 | Unit net $ 15.64 | 100-user profit/mo $  1518.6
+Power users 10% | Blended API $ 4.42 | Polar fee $1.56 | Unit net $ 13.02 | 100-user profit/mo $  1256.6
+Power users 15% | Blended API $ 5.73 | Polar fee $1.56 | Unit net $ 11.71 | 100-user profit/mo $  1125.6
+Power users 25% | Blended API $ 8.35 | Polar fee $1.56 | Unit net $  9.09 | 100-user profit/mo $   863.6
+Power users 40% | Blended API $12.28 | Polar fee $1.56 | Unit net $  5.16 | 100-user profit/mo $   470.6
+Power users 55% | Blended API $16.21 | Polar fee $1.56 | Unit net $  1.23 | 100-user profit/mo $    77.6
+Power users 65% | Blended API $18.83 | Polar fee $1.56 | Unit net $ -1.39 | 100-user profit/mo $  -184.4
+
+--- PART 3: 2027 PAYMENT RAIL ANNUAL FEE DRAG ($29 avg order, 40% non-US cards) ---
+$500/mo ($6000/yr): StripeStd $271.2 | PolarStart $478.91 | PolarPro $626.14 | StripeMoR $481.2 | Gumroad $973.2 | Store15% $900 | Store30% $1800 (Polar saves $494.29/yr vs Gumroad)
+$2000/mo ($24000/yr): StripeStd $1088.4 | PolarStart $1840.61 | PolarPro $1710.13 | StripeMoR $1928.4 | Gumroad $3902.4 | Store15% $3600 | Store30% $7200 (Polar saves $2192.27/yr vs Gumroad)
+$5000/mo ($60000/yr): StripeStd $2719.2 | PolarStart $4558.02 | PolarPro $3873.34 | StripeMoR $4819.2 | Gumroad $9751.2 | Store15% $9000 | Store30% $18000 (Polar saves $5877.86/yr vs Gumroad)

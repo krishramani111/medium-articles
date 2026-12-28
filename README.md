@@ -8,6 +8,7 @@ Each article lives in its own top-level folder so everything stays organized in 
 
 | Folder | Description | Article |
 |---|---|---|
+| [`dev-income-2027/`](./dev-income-2027/) | Zero-dependency Node.js 12-month & 24-month unit-economics simulator for 6 developer income streams in 2027 (fees, API COGS, churn, taxes) | 2027 Developer Income Streams (Draft in review) |
 | [`claude-shell-diet/`](./claude-shell-diet/) | Zero-dependency Claude Code `PreToolUse` hook and benchmark that cuts noisy shell output tokens by 91% | [Six Shell Commands Burned 24,068 Tokens in Claude Code. A Zero-Dependency Hook Cut It by 91%.](https://medium.com/@krishramani111/six-shell-commands-burned-24-068-tokens-in-claude-code-a-zero-dependency-hook-cut-it-by-91-62dfe6466785) |
 | [`opus56-preflight/`](./opus56-preflight/) | Dependency-free Node.js preflight scanner for migrating codebases to Claude Opus 5.6 | [Claude Opus 5.6 Just Landed. 6 Things That Break If You Only Swap the Model ID.](https://medium.com/@krishramani111/claude-opus-5-6-just-landed-6-things-that-break-if-you-only-swap-the-model-id-72867198b85b) |
 | [`mcp-security-check/`](./mcp-security-check/) | Dependency-free Node.js break-test harness for local MCP file and search handlers | [I Tried Breaking My Own Local MCP Server. 4 Holes Fell in 10 Minutes.](https://medium.com/@krishramani111/i-tried-breaking-my-own-local-mcp-server-4-holes-fell-in-10-minutes-00a434901b4c) |
